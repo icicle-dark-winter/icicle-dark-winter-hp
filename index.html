@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Icicle Remixes</title>
+
+    <style>
+        .year-menu {
+            margin-bottom: 20px;
+        }
+
+        .year-menu button {
+            background: #111;
+            color: white;
+            border: 1px solid #555;
+            padding: 6px 12px;
+            margin-right: 5px;
+            margin-bottom: 5px;
+            cursor: pointer;
+            font-family: Arial;
+        }
+
+        .year-menu button:hover {
+            background: #333;
+        }
+
+        .year-block {
+            display: none;
+        }
+
+        .year-block ul {
+            padding-left: 20px;
+        }
+
+        .year-block li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+
+        <header>
+            <img src="banner.jpg" alt="Logo do Site" class="banner-img">
+        </header>
+
+        <div id="main-layout">
+
+            <aside id="sidebar">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Top</a></li>
+                        <li><a href="information.html">Information</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                        <li><a href="music.html">Music</a></li>
+                        <li><a href="works.html">Works</a></li>
+                        <li><a href="link.html">Link</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <main id="content">
+
+                <section>
+                    <h2 class="section-title">
+                        ここで私のHPを確認できます
+                        (Here you can check my HP)
+                    </h2>
+
+                    <div class="inner-content">
+                        <p>
+                            Here is my home, I post song and other projects.
+                        </p>
+
+                        <p>
+                            ここは私の家で、歌やその他のプロジェクトを投稿しています。
+                        </p>
+                    </div>
+                </section>
+
+                <section>
+
+                    <h2 class="section-title">
+                        最新ニュース (Latest News)
+                    </h2>
+
+                    <!-- BOTÕES DOS ANOS -->
+                    <div class="year-menu">
+                        <button onclick="showYear('2026')">2026</button>
+                        <button onclick="showYear('2025')">2025</button>
+                        <button onclick="showYear('2024')">2024</button>
+                        <button onclick="showYear('2023')">2023</button>
+                        <button onclick="showYear('2022')">2022</button>
+                    </div>
+
+                    <div class="inner-content">
+
+                        <!-- 2026 -->
+                        <div class="year-block" id="year-2026">
+                            <ul>
+                                <li>2026/05/22 - パワプロ8 – 伝説最強戦 (Recorded again)</li>
+                                <li>2026/05/10 - <b>Site update</b></li>
+                                <li>2026/01/23 - Saga Frontier 2 – Mißgestalt</li>
+                            </ul>
+                        </div>
+
+                        <!-- 2025 -->
+                        <div class="year-block" id="year-2025">
+                            <ul>
+                                <li>2025/12/22 - Super Robot Wars - Dark Prison (2025 Remake)</li>
+                                <li>2025/12/21 - Final Fantasy – Save Them!</li>
+                                <li>2025/12/16 - Star Ocean 2 – White the Heart</li>
+                                <li>2025/10/02 - パワプロ8 – 伝説最強戦</li>
+                                <li>2025/07/23 - Chrono Cross – Scars of Time</li>
+                            </ul>
+                        </div>
+
+                        <!-- 2024 -->
+                        <div class="year-block" id="year-2024">
+                            <ul>
+                                <li>2024/12/29 - Mega Man X4 – Opening Stage (X)</li>
+                                <li>2024/08/06 - Super Smash Bros Melee – Together we ride</li>
+                                <li>2024/08/06 - Mega Man 3 – Shadow Man</li>
+                                <li>2024/07/23 - Tales of Eternia – Dragon Rock Mountain</li>
+                                <li>2024/07/22 - Sengoku Rance – Rough Edge</li>
+                                <li>2024/06/21 - Mega Man Zero 2 – Departure</li>
+                                <li>2024/06/04 - TOUHOU 13 – Let’s Live in a Lovely Cemetery</li>
+                                <li>2024/06/02 - Mega Man 8 – Frost Man</li>
+                                <li>2024/04/22 - Mega Man X6 – Rainy Turtloid</li>
+                                <li>2024/04/22 - Mega Man X – Armored Armadillo</li>
+                                <li>2024/04/19 - Chrono Trigger – Peaceful Days (MU Ver)</li>
+                                <li>2024/04/04 - Sonic Adventure 2 – Metal Harbor</li>
+                                <li>2024/01/21 - Super Mario RPG – Forest Maze</li>
+                            </ul>
+                        </div>
+
+                        <!-- 2023 -->
+                        <div class="year-block" id="year-2023">
+                            <ul>
+                                <li>2023/12/17 - SEGAGAGA (セガガガ) – Steel Squad</li>
+                                <li>2023/10/10 - Sengoku Rance – Running to the Straight</li>
+                                <li>2023/09/15 - Super Robot Wars – WILD FLUG</li>
+                                <li>2023/09/01 - Super Smash Bros Brawl – Final Destination</li>
+                                <li>2023/08/30 - FF6 – Decisive Battle</li>
+                                <li>2023/08/22 - Thunder Force V – Duel of Top</li>
+                                <li>2023/08/20 - Mega Man X3 – Gravity Beetle</li>
+                                <li>2023/08/05 - Thunder Force V – Legendary Wings</li>
+                                <li>2023/08/03 - Broken Thunder – The Justice Ray Part 3</li>
+                                <li>2023/07/28 - Super Robot Wars – Flapper Girl</li>
+                                <li>2023/07/18 - Thunder Force V – Rising Blue Lightning</li>
+                                <li>2023/07/12 - Sengoku Rance – Ontology</li>
+                                <li>2023/07/10 - Mega Man X2 – Flame Stag</li>
+                                <li>2023/07/02 - Castlevania – Bloody Tears</li>
+                                <li>2023/06/29 - Mystic Ark – Overworld Battle</li>
+                                <li>2023/06/29 - Super Robot Wars – Dark Prison (OLD)</li>
+                                <li>2023/06/28 - Mega Man 3 – Password</li>
+                                <li>2023/06/26 - FF7 – Still More Fighting</li>
+                                <li>2023/06/21 - Dragon Ball Z – Rock the Dragon!</li>
+                                <li>2023/06/20 - Xenoblade Chronicles – You Will Know Our Names</li>
+                                <li>2023/06/19 - Broken Thunder – Fire Leo 05P SYRINX</li>
+                                <li>2023/06/15 - Mother – Tank Battle</li>
+                                <li>2023/06/12 - Hyper Duel – Black Rain</li>
+                                <li>2023/06/08 - Sonic Adventure – Crank up the Eggman!</li>
+                                <li>2023/06/06 - FF6 – Searching for Friends (HM - MU Ver)</li>
+                                <li>2023/06/05 - FF9 – Trance Kuja</li>
+                                <li>2023/06/01 - Sengoku BASARA 2 – Date Masamune’s Theme</li>
+                                <li>2023/05/23 - Super Robot Wars – Just Communication</li>
+                                <li>2023/05/21 - Medarot 4 – Do or Die!</li>
+                                <li>2023/05/21 - Super Robot Wars – Crossbone Gundam</li>
+                                <li>2023/05/16 - Sonic Adventure 2 – Mission Street (Rumble HWY)</li>
+                                <li>2023/05/01 - Sonic Adventure – Twinkle Cart</li>
+                                <li>2023/04/25 - Blast Wind – Ultimate Destroyer</li>
+                                <li>2023/04/24 - TOUHOU 10 – Sanae Kochiya’s Theme</li>
+                                <li>2023/04/21 - Thunder Force IV – Metal Squad</li>
+                                <li>2023/04/17 - Super Smash Bros 64 – Metal Mario</li>
+                                <li>2023/04/17 - Dragon Ball Z – Army Theme</li>
+                                <li>2023/03/31 - FF10 – Otherworld</li>
+                                <li>2023/03/25 - Treasure of the Rudras – The Spirit Chaser</li>
+                                <li>2023/03/25 - Metal Gear Rising – It has to be this way</li>
+                                <li>2023/03/16 - BULLY – Preppies Theme</li>
+                                <li>2023/03/16 - FF6 - Searching for Friends (Calm ver)</li>
+                                <li>2023/01/24 - NARUTO – Rock Lee (V-Metal + Shreddage Version)</li>
+                            </ul>
+                        </div>
+
+                        <!-- 2022 -->
+                        <div class="year-block" id="year-2022">
+                            <ul>
+                                <li>2022/11/19 - Super Mario World – Overworld</li>
+                                <li>2022/11/15 - Mega Man 3 – Stage Select</li>
+                                <li>2022/10/27 - Undertale – Megalovania</li>
+                                <li>2022/10/10 - Mega Man X2 – Magna Centipede</li>
+                                <li>2022/09/30 - Judas Priest – Painkiller</li>
+                                <li>2022/09/02 - Metallica – Battery</li>
+                                <li>2022/09/02 - Metallica – Master of Puppets</li>
+                                <li>2022/09/02 - Chrono Trigger - Peaceful Days</li>
+                                <li>2022/04/28 - Sonic Adventure – Speed Up!</li>
+                                <li>2022/04/27 - <b>Icicle Remixes started!</b></li>
+                            </ul>
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+        </div>
+    </div>
+
+    <script>
+        function showYear(year) {
+
+            const blocks = document.querySelectorAll('.year-block');
+
+            blocks.forEach(block => {
+                block.style.display = 'none';
+            });
+
+            document.getElementById('year-' + year).style.display = 'block';
+        }
+
+        // Abre 2026 automaticamente
+        showYear('2026');
+    </script>
+
+</body>
+</html>

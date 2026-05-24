@@ -1,0 +1,146 @@
+/* Configurações Gerais */
+body {
+    background-image: url("../images/dark_winter_image_by_marisaeasto.jpg");
+    background-size: cover;          /* Preenche toda a tela */
+    background-position: center;     /* Centraliza */
+    background-repeat: no-repeat;    /* Não repete */
+    background-attachment: fixed;    /* Fundo não se move com o scroll */
+
+    font-family: "MS PGothic", "Trebuchet MS", sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Container que segura tudo no meio */
+#container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    border: 1px solid #000;
+}
+
+/* Cabeçalho */
+header {
+    background-color: black;
+    border-bottom: 2px solid #000;
+}
+
+.banner-img {
+    width: 100%;
+    display: block;
+}
+
+/* Layout em duas colunas usando Flexbox */
+#main-layout {
+    display: flex;
+}
+
+/* Barra Lateral */
+#sidebar {
+    width: 200px;
+    border-right: 1px solid #333;
+    background-color: #f0f0f0;
+}
+
+#sidebar nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#sidebar nav li a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: blue;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+}
+
+#sidebar nav li a:hover {
+    background-color: #ddd;
+}
+
+/* Área de Conteúdo */
+#content {
+    flex-grow: 1;
+    padding: 10px;
+}
+
+/* Estilo das barras azuis de título */
+.section-title {
+    background-color: #2e3192; /* Azul escuro do print */
+    color: white;
+    padding: 5px 10px;
+    font-size: 16px;
+    margin-top: 0;
+    border-radius: 3px;
+}
+
+.inner-content {
+    padding: 10px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Página Music */
+
+.music-category {
+    margin-bottom: 30px;
+}
+
+.music-category h3 {
+    background-color: #e5e5e5;
+    border-left: 5px solid #2e3192;
+    padding: 8px;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.music-subcategory h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.music-list {
+    list-style: none;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.music-list li {
+    margin-bottom: 8px;
+}
+
+.music-list a {
+    text-decoration: none;
+    color: blue;
+    font-size: 15px;
+}
+
+.music-list a:hover {
+    text-decoration: underline;
+}
+
+.year-menu {
+    margin-bottom: 20px;
+}
+
+.year-menu button {
+    background: #111;
+    color: white;
+    border: 1px solid #555;
+    padding: 6px 12px;
+    margin-right: 5px;
+    cursor: pointer;
+    font-family: Arial;
+}
+
+.year-menu button:hover {
+    background: #333;
+}
+
+.year-block {
+    display: none;
+}
